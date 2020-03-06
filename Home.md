@@ -1,4 +1,4 @@
 ## Spin-the-Bottle Android App
 
 This is how the app looks
-![initial state](C:\Users\User\Pictures\androidview.png)
+![initial state](https://github.com/androidview.png)
